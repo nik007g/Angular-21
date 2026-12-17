@@ -9,4 +9,9 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('angular-21');
+  
+  
+  buttonClicked(){
+    console.log('button clicked');
+  }
 }
